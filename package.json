@@ -1,0 +1,24 @@
+{
+  "name": "leettrack",
+  "version": "1.0.0",
+  "description": "LeetCode tracker CLI — fetch live stats by username. JSON output for Hermes agent, --pretty for humans.",
+  "type": "module",
+  "bin": {
+    "leettrack": "./bin/leettrack.js"
+  },
+  "scripts": {
+    "start": "node bin/leettrack.js"
+  },
+  "keywords": [
+    "leetcode",
+    "tracker",
+    "cli",
+    "hermes"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^6.0.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^15.0.0"
+  }
+}
